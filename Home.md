@@ -1,2 +1,3 @@
-Welcome to the wd106b wiki!
-*[name](yeeeeeeeeeeeeeeeeeeeeeeeee)
+* [HTML](html)
+* [CSS](css)
+* [JavaScript](javascript)
